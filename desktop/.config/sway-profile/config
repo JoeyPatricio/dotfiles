@@ -5,3 +5,28 @@ input type:keyboard xkb_options altwin:swap_lalt_lwin
 workspace_layout default
 include ~/.config/sway-profile/appearance
 include ~/.config/machine/desktop-theme.conf
+
+set $ws_switch exec ~/.config/sway-profile/workspace switch
+set $ws_move exec ~/.config/sway-profile/workspace move
+
+workspace 101:1 output HDMI-A-1
+workspace 102:2 output HDMI-A-1
+workspace 103:3 output HDMI-A-1
+workspace 104:4 output HDMI-A-1
+workspace 105:5 output HDMI-A-1
+workspace 106:6 output HDMI-A-1
+workspace 107:7 output HDMI-A-1
+workspace 108:8 output HDMI-A-1
+workspace 109:9 output HDMI-A-1
+workspace 110:10 output HDMI-A-1
+
+workspace 201:1 output DP-1
+workspace 202:2 output DP-1
+workspace 203:3 output DP-1
+workspace 204:4 output DP-1
+workspace 205:5 output DP-1
+workspace 206:6 output DP-1
+workspace 207:7 output DP-1
+workspace 208:8 output DP-1
+workspace 209:9 output DP-1
+workspace 210:10 output DP-1

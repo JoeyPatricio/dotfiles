@@ -1,0 +1,16 @@
+#!/bin/sh
+set -eu
+
+output=$(swaymsg -r -t get_workspaces | jq -er '.[] | select(.focused) | .output')
+case "$output" in
+    HDMI-A-1) base=100 ;;
+    DP-1) base=200 ;;
+    *) exit 1 ;;
+esac
+
+workspace="$((base + $2)):$2"
+case "$1" in
+    switch) exec swaymsg workspace "$workspace" ;;
+    move) exec swaymsg move container to workspace "$workspace" ;;
+    *) exit 1 ;;
+esac
